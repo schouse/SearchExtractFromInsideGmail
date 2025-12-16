@@ -6,5 +6,4 @@ This is a small app (partly vibe-coded) that can search mails within your Gmail 
 
 2FA is needed.
 
-Sender email and search strings are hard-coded presently. 
-To-do is making these customisable.
+Sender email and search strings are hard-coded presently. Next is making these customisable.
