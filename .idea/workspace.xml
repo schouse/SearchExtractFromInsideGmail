@@ -4,21 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="bbdc7f37-7773-4fc2-831a-83a51e355542" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/IndiamartExtractor.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/csv_store.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/extractor_ui.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/imap_client.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/indiamart_parser.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lead_models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main_indiamart_extractor.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/settings_store.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/worker.py" afterDir="false" />
+    <list default="true" id="bbdc7f37-7773-4fc2-831a-83a51e355542" name="Changes" comment="Initial commit">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/indiamart_parser.py" beforeDir="false" afterPath="$PROJECT_DIR$/indiamart_parser.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,6 +16,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "schouse"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/schouse/SearchExtractFromInsideGmail",
+    "accountId": "71c98329-70c9-4a8a-8123-7b76493dd6d5"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0
 }</component>
@@ -91,6 +91,19 @@
       <option name="presentableId" value="Default" />
       <updated>1765875678551</updated>
     </task>
+    <task id="LOCAL-00001" summary="Initial commit">
+      <option name="closed" value="true" />
+      <created>1765886420452</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1765886420452</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial commit" />
   </component>
 </project>

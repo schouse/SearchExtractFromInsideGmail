@@ -27,7 +27,7 @@ def parse_indiamart_html(html: str) -> dict:
         if mail and mail.lower() != "buyleads@indiamart.com":
             buyer_email = mail
             break
-
+#
     # name + address often appear just before "Click to call"
     click_to_call = soup.find(string=re.compile(r"Click to call", re.I))
     if click_to_call:
